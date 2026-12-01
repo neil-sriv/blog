@@ -36,5 +36,5 @@ read lots of books, currently:
 
 - I, Robot by Asimov
 - Everyone In My Family Has Killed Someone by Benjamin Stevenson
-- Outliers by Malcom Gladwell
+- Range by David Epstein *just finished*
 - Dungeon Crawler Carl by Matt Dinniman *just finished*
