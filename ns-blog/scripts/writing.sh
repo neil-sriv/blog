@@ -177,6 +177,10 @@ source = $src
 target = "content"
 
 [[module.mounts]]
+source = "pages"
+target = "content"
+
+[[module.mounts]]
 source = "data"
 target = "data"
 

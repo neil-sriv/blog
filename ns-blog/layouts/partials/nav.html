@@ -2,3 +2,4 @@
 {{ range $i, $item := .Site.Menus.main }}
 <a href="{{ $item.URL }}"{{ if or ($.IsMenuCurrent "main" $item) ($.HasMenuCurrent "main" $item) }} aria-current="page"{{ end }}><span class="nav-index">{{ printf "%02d" (add $i 1) }}</span><span class="nav-label">{{ lower $item.Name }}</span></a>
 {{ end }}
+<a href="{{ "/projects/" | relURL }}"{{ if eq .RelPermalink "/projects/" }} aria-current="page"{{ end }}><span class="nav-index">{{ printf "%02d" (add (len .Site.Menus.main) 1) }}</span><span class="nav-label">projects</span></a>

@@ -265,6 +265,52 @@ html[data-style="classic"] a.anchor{
       }
   }
   
+html[data-style="classic"] .project-group{
+  margin: 1.5rem 0;
+}
+
+html[data-style="classic"] .project-list{
+  list-style: none;
+  padding: 0;
+  margin: 0.75rem 0 0;
+}
+
+html[data-style="classic"] .project-item{
+  margin: 0 0 1rem;
+}
+
+html[data-style="classic"] .project-link{
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+html[data-style="classic"] .project-name{
+  color: #8cc2dd;
+  text-decoration: underline;
+}
+
+html[data-style="classic"] .project-link:visited .project-name{
+  color: #a98be0;
+}
+
+html[data-style="classic"] .project-desc{
+  display: block;
+  margin-top: 0.2rem;
+}
+
+html[data-style="classic"] .project-url{
+  display: block;
+  margin-top: 0.15rem;
+  color: #c9d1d9;
+  font-size: 0.9em;
+  overflow-wrap: anywhere;
+}
+
+html[data-style="classic"] .project-empty{
+  color: #c9d1d9;
+}
+
 /* STYLING OVERRIDES FOR PHONE */
 @media (max-width: 768px) {
   html[data-style="classic"] .wrapper{

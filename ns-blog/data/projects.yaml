@@ -1,0 +1,22 @@
+groups:
+  - id: self-hosted
+    title: Self-hosted
+    items:
+      - name: Queue
+        description: A public queue for music, writing, films, shows, and links anyone can add to.
+        url: https://q.neilsriv.tech
+      - name: Ring
+        description: Sign in to read and write your letters.
+        url: https://ring.neilsriv.tech
+      - name: Podium
+        description: Competitive programming lessons, drills, games, and a practice arena.
+        url: https://cp.neilsriv.tech
+      - name: Specs viewer
+        description: Markdown viewer for specs and notes.
+        url: https://specs.neilsriv.tech
+      - name: Blindfold
+        description: Sign-in page that asks for an account to continue.
+        url: https://blindfold.neilsriv.tech
+  - id: cursor
+    title: Published with Cursor
+    items: []

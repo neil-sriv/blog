@@ -1,0 +1,29 @@
+{{ define "main" }}
+<article class="projects-page">
+  <header class="page-head page-header">
+    <div class="page-head-copy">
+      <h1 class="page-title">{{ .Title }}</h1>
+    </div>
+  </header>
+  {{ range site.Data.projects.groups }}
+  <section class="project-group" aria-labelledby="project-group-{{ .id }}">
+    <h2 id="project-group-{{ .id }}">{{ .title }}</h2>
+    {{ with .items }}
+    <ul class="project-list">
+      {{ range . }}
+      <li class="project-item">
+        <a class="project-link" href="{{ .url }}" target="_blank" rel="noopener noreferrer">
+          <span class="project-name">{{ .name }}</span>
+          <span class="project-desc">{{ .description }}</span>
+          <span class="project-url">{{ .url }}</span>
+        </a>
+      </li>
+      {{ end }}
+    </ul>
+    {{ else }}
+    <p class="project-empty">None of these currently load without a private sign-in.</p>
+    {{ end }}
+  </section>
+  {{ end }}
+</article>
+{{ end }}

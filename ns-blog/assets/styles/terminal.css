@@ -324,7 +324,7 @@ html[data-style="terminal"] p, html[data-style="terminal"] ul, html[data-style="
   max-width: var(--measure);
 }
 
-html[data-style="terminal"] .site-line, html[data-style="terminal"] .blog-posts, html[data-style="terminal"] .foot-links, html[data-style="terminal"] .custom-toc ul, html[data-style="terminal"] .tag-row, html[data-style="terminal"] p:has(img){
+html[data-style="terminal"] .site-line, html[data-style="terminal"] .blog-posts, html[data-style="terminal"] .project-list, html[data-style="terminal"] .foot-links, html[data-style="terminal"] .custom-toc ul, html[data-style="terminal"] .tag-row, html[data-style="terminal"] p:has(img){
   max-width: none;
 }
 
@@ -872,6 +872,56 @@ html[data-style="terminal"] body .admonition.memo, html[data-style="terminal"] b
   }
 }
 
+html[data-style="terminal"] .project-group{
+  margin: var(--space-5) 0;
+}
+
+html[data-style="terminal"] .project-list{
+  margin: var(--space-3) 0 0;
+  padding: 0;
+  list-style: none;
+  border: var(--rule);
+}
+
+html[data-style="terminal"] .project-item + .project-item{
+  border-top: var(--rule);
+}
+
+html[data-style="terminal"] .project-link{
+  display: grid;
+  gap: 0.15rem;
+  padding: 0.7rem 0.75rem;
+  color: inherit;
+  text-decoration: none;
+}
+
+html[data-style="terminal"] .project-link:hover{
+  background: var(--bg-elev);
+}
+
+html[data-style="terminal"] .project-name{
+  color: var(--accent);
+  font-weight: 500;
+}
+
+html[data-style="terminal"] .project-link:visited .project-name{
+  color: var(--accent-visited);
+}
+
+html[data-style="terminal"] .project-desc{
+  color: var(--fg);
+}
+
+html[data-style="terminal"] .project-url{
+  color: var(--fg-dim);
+  font-size: var(--text-sm);
+  overflow-wrap: anywhere;
+}
+
+html[data-style="terminal"] .project-empty{
+  color: var(--fg-muted);
+}
+
 @media (max-width: 480px) {
   html[data-style="terminal"] .listing-head{
     display: none;
@@ -880,5 +930,9 @@ html[data-style="terminal"] body .admonition.memo, html[data-style="terminal"] b
   html[data-style="terminal"] .blog-posts li{
     grid-template-columns: 1fr;
     row-gap: 0.1rem;
+  }
+
+  html[data-style="terminal"] .project-link{
+    padding: 0.8rem 0.7rem;
   }
 }
